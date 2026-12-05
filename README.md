@@ -1,10 +1,6 @@
 <h1 align="center">Hi there, I'm James O. Balito 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=620&lines=Aspiring+Full-Stack+Web+Developer;Laravel+%2B+React.js+%2B+Filament;AI-Assisted+Coding+Workflow" alt="Typing SVG" />
-</p>
-
-<p align="center">
   <a href="mailto:Jamesbalito@gmail.com">
     <img src="https://img.shields.io/badge/Open%20to%20Work-🟢%20Actively%20Looking-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="Open to Work">
   </a>
@@ -21,11 +17,13 @@
 
 ## 🧑‍💻 About Me
 
-Aspiring **Full-Stack Web Developer** and **Information Systems** student with practical experience building dynamic web applications using **Laravel**, **React.js**, and **Filament** — accelerated by AI-assisted and agentic coding tools. I combine strong system analysis skills with a passion for building seamless, high-performance user interfaces and robust automated data systems.
+Aspiring **Full-Stack Web Developer** and **Bachelor of Science in Information Systems** graduate with practical experience building dynamic web applications using **Laravel**, **React.js**, **Filament**, and **Typescript** — accelerated by AI-assisted and agentic coding tools. I combine strong system analysis skills with a passion for building seamless, high-performance user interfaces and robust automated data systems.
 
 - 🌱 Learning more about full-stack architecture and system analysis
 - 🤖 Using AI-assisted and agentic coding tools (DeepSeek, Claude, Gemini) for debugging, refactoring, and documentation
-- 📍 Based in Victorias City, Philippines
+- 🟢 **Actively looking for a job** — open to full-stack, front-end, or AI-assisted development roles
+- 🌐 Check out my **portfolio** → (https://jamesbalito.vercel.app/)
+- 📍 Based in Visayas, Philippines
 - 📫 Reach me at **Jamesbalito@gmail.com**
 
 ---
