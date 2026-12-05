@@ -22,7 +22,7 @@ Aspiring **Full-Stack Web Developer** and **Bachelor of Science in Information S
 - 🌱 Learning more about full-stack architecture and system analysis
 - 🤖 Using AI-assisted and agentic coding tools (DeepSeek, Claude, Gemini) for debugging, refactoring, and documentation
 - 🟢 **Actively looking for a job** — open to full-stack, front-end, or AI-assisted development roles
-- 🌐 Check out my **portfolio** → (https://jamesbalito.vercel.app/)
+- 🚀 **Portfolio** — [Explore My Projects](https://jamesbalito.vercel.app/)
 - 📍 Based in Visayas, Philippines
 - 📫 Reach me at **Jamesbalito@gmail.com**
 
