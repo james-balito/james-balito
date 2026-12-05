@@ -1,7 +1,13 @@
 <h1 align="center">Hi there, I'm James O. Balito 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Web+Developer;Information+Systems+Graduate;Laravel+%2B+React.js+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=620&lines=Aspiring+Full-Stack+Web+Developer;Laravel+%2B+React.js+%2B+Filament;AI-Assisted+Coding+Workflow" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="mailto:Jamesbalito@gmail.com">
+    <img src="https://img.shields.io/badge/Open%20to%20Work-🟢%20Actively%20Looking-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="Open to Work">
+  </a>
 </p>
 
 <p align="center">
@@ -15,9 +21,10 @@
 
 ## 🧑‍💻 About Me
 
-Aspiring **Full-Stack Developer** and **Bachelor of Science in Information Systems** graduate with practical experience engineering dynamic web applications using **Laravel**, **React.js**, and **TypeScript**. I combine strong system analysis skills with a passion for building seamless, high-performance user interfaces and robust automated data systems.
+Aspiring **Full-Stack Web Developer** and **Information Systems** student with practical experience building dynamic web applications using **Laravel**, **React.js**, and **Filament** — accelerated by AI-assisted and agentic coding tools. I combine strong system analysis skills with a passion for building seamless, high-performance user interfaces and robust automated data systems.
 
 - 🌱 Learning more about full-stack architecture and system analysis
+- 🤖 Using AI-assisted and agentic coding tools (DeepSeek, Claude, Gemini) for debugging, refactoring, and documentation
 - 📍 Based in Victorias City, Philippines
 - 📫 Reach me at **Jamesbalito@gmail.com**
 
@@ -38,6 +45,8 @@ Bachelor of Science in Information Systems
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
@@ -47,6 +56,7 @@ Bachelor of Science in Information Systems
 ![React](https://img.shields.io/badge/React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Filament](https://img.shields.io/badge/Filament-FDAE4B?style=for-the-badge&logo=laravel&logoColor=black)
 
 **Databases & Tools**
@@ -56,6 +66,15 @@ Bachelor of Science in Information Systems
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+**AI & Agentic Coding**
+
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+> **Also familiar with:** Java, C++, and Bootstrap from academic coursework.
+> **AI-assisted development:** Using DeepSeek, Claude, and Gemini as agentic coding assistants for debugging, refactoring, and documentation.
 
 ---
 
@@ -89,6 +108,7 @@ Developed an automated cross-sheet Excel pipeline using AI-assisted workflows to
 ### 💅 Nails Booking Management System
 *Personal Project · Full-Stack Developer*
 Built a booking system for my girlfriend's small business to manage client appointments and streamline scheduling.
+
 <a href="https://glossxclaw.vercel.app/">
   <img src="https://img.shields.io/badge/View%20Live%20Site-glossxclaw.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View Live Site">
 </a>
