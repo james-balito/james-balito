@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm James O. Balito 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Aspiring+Full-Stack+Developer;Information+Systems+Student;Laravel+%2B+React.js+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Web+Developer;Information+Systems+Graduate;Laravel+%2B+React.js+Enthusiast" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -15,9 +15,8 @@
 
 ## 🧑‍💻 About Me
 
-Aspiring **Full-Stack Developer** and **Information Systems** student with practical experience engineering dynamic web applications using **Laravel**, **React.js**, and **Filament**. I combine strong system analysis skills with a passion for building seamless, high-performance user interfaces and robust automated data systems.
+Aspiring **Full-Stack Developer** and **Bachelor of Science in Information Systems** graduate with practical experience engineering dynamic web applications using **Laravel**, **React.js**, and **TypeScript**. I combine strong system analysis skills with a passion for building seamless, high-performance user interfaces and robust automated data systems.
 
-- 🔭 Currently working on my **Capstone Project** — a Web-Based Veterinary Appointments & Pet Product Shopping System
 - 🌱 Learning more about full-stack architecture and system analysis
 - 📍 Based in Victorias City, Philippines
 - 📫 Reach me at **Jamesbalito@gmail.com**
