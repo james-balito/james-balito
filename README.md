@@ -86,9 +86,12 @@ Developed a real-time inventory and POS system using the **TALL stack** and **Fi
 *Personal Project · Full-Stack Developer*
 Developed an automated cross-sheet Excel pipeline using AI-assisted workflows to optimize formulas and eliminate manual data entry.
 
-### 🛍️ Men's Station Thrifting Store
-*Academic Project · Videographer & WordPress Developer*
-Served as Videographer and Editor for promotional commercial videos while enhancing the WordPress website UI to improve user engagement.
+### 💅 Nails Booking Management System
+*Personal Project · Full-Stack Developer*
+Built a booking system for my girlfriend's small business to manage client appointments and streamline scheduling.
+<a href="https://glossxclaw.vercel.app/">
+  <img src="https://img.shields.io/badge/View%20Live%20Site-glossxclaw.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View Live Site">
+</a>
 
 ---
 
