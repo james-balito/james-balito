@@ -10,7 +10,7 @@
   <a href="mailto:Jamesbalito@gmail.com"><img src="https://img.shields.io/badge/Email-Jamesbalito%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/james-balito"><img src="https://img.shields.io/badge/GitHub-james--balito-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://linkedin.com/in/jamesbalito"><img src="https://img.shields.io/badge/LinkedIn-jamesbalito-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Location-Victorias%20City%2C%20PH-4CAF50?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location">
+  <img src="https://img.shields.io/badge/Location-Western%2CVisayas,%2C%20PH-4CAF50?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location">
 </p>
 
 ---
