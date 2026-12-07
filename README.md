@@ -17,7 +17,7 @@
 
 ## 🧑‍💻 About Me
 
-Aspiring **Full-Stack Web Developer** and **Bachelor of Science in Information Systems** graduate with practical experience building dynamic web applications using **Laravel**, **React.js**, **Filament**, and **Typescript** — accelerated by AI-assisted and agentic coding tools. I combine strong system analysis skills with a passion for building seamless, high-performance user interfaces and robust automated data systems.
+**Full-Stack Web Developer** and **Bachelor of Science in Information Systems** graduate with practical experience building dynamic web applications using **Laravel**, **React.js**, **Filament**, and **Typescript** — accelerated by AI-assisted and agentic coding tools. I combine strong system analysis skills with a passion for building seamless, high-performance user interfaces and robust automated data systems.
 
 - 🌱 Learning more about full-stack architecture and system analysis
 - 🤖 Using AI-assisted and agentic coding tools (DeepSeek, Claude, Gemini) for debugging, refactoring, and documentation
@@ -92,10 +92,6 @@ Bachelor of Science in Information Systems
 ### 🐾 Web-Based Veterinary Appointments & Pet Product Shopping System
 *Capstone Project · System Analyst & Front-End Developer*
 Analyzed complex workflows to eliminate bottlenecks and refined the front-end UI to deliver a seamless, intuitive user experience.
-
-### 🔐 Secure Profiling System with Role-Based Access Control & Automated Announcements
-*2nd Year Mini-Capstone Project · Front-End Developer*
-Designed and implemented secure, intuitive profiling and announcement interfaces to streamline navigation across different user roles.
 
 ### 📦 Hardware Inventory & Point of Sales System
 *Personal Project · Full-Stack Developer*
