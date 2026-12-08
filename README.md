@@ -90,26 +90,27 @@ Bachelor of Science in Information Systems
 ## 🚀 Projects
 
 ### 💅 Nails Booking Management System
-*Personal Project · Full-Stack Developer*
+*Personal Project · Full-Stack Developer* <br>
 Built a booking system for my girlfriend's small business to manage client appointments and streamline scheduling.
+<br>
 <a href="https://glossxclaw.vercel.app/">
   <img src="https://img.shields.io/badge/View%20Live%20Site-glossxclaw.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View Live Site">
 </a>
 
 ### 🐾 Payroll with Attendance Import Management System
-*Intern Project · Front-End Developer*
+*Intern Project · Front-End Developer* <br>
 Built core front-end payroll modules using the **RILT Stack**, optimizing state management to ensure accurate, real-time data rendering.
 
 ### 🐾 Web-Based Veterinary Appointments & Pet Product Shopping System
-*Capstone Project · System Analyst & Front-End Developer*
+*Capstone Project · System Analyst & Front-End Developer* <br>
 Analyzed complex workflows to eliminate bottlenecks and refined the front-end UI to deliver a seamless, intuitive user experience.
 
 ### 📦 Hardware Inventory & Point of Sales System
-*Personal Project · Full-Stack Developer*
+*Personal Project · Full-Stack Developer* <br>
 Developed a real-time inventory and POS system using the **TALL stack** and **Filament**, featuring automated stock updates, advanced search filtering, and live sales reporting.
 
 ### 📊 Automated Excel Data Insertion & Calculation System
-*Personal Project · Full-Stack Developer*
+*Personal Project · Full-Stack Developer* <br>
 Developed an automated cross-sheet Excel pipeline using AI-assisted workflows to optimize formulas and eliminate manual data entry.
 
 ---
