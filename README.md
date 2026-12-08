@@ -22,8 +22,8 @@
 - 🌱 Learning more about full-stack architecture and system analysis
 - 🤖 Using AI-assisted and agentic coding tools (DeepSeek, Claude, Gemini) for debugging, refactoring, and documentation
 - 🟢 **Actively looking for a job** — open to full-stack, front-end, or AI-assisted development roles
-- 🚀 **Portfolio** — [Explore My Projects](https://jamesbalito.vercel.app/)
-- 📍 Based in Visayas, Philippines
+- 🚀 **Portfolio** — [Explore My Porfolio](https://jamesbalito.vercel.app/)
+- 📍 Based in Western Visayas, Philippines
 - 📫 Reach me at **Jamesbalito@gmail.com**
 
 ---
@@ -89,6 +89,17 @@ Bachelor of Science in Information Systems
 
 ## 🚀 Projects
 
+### 💅 Nails Booking Management System
+*Personal Project · Full-Stack Developer*
+Built a booking system for my girlfriend's small business to manage client appointments and streamline scheduling.
+<a href="https://glossxclaw.vercel.app/">
+  <img src="https://img.shields.io/badge/View%20Live%20Site-glossxclaw.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View Live Site">
+</a>
+
+### 🐾 Payroll with Attendance Import Management System
+*Intern Project · Front-End Developer*
+Built core front-end payroll modules using the **RILT Stack**, optimizing state management to ensure accurate, real-time data rendering.
+
 ### 🐾 Web-Based Veterinary Appointments & Pet Product Shopping System
 *Capstone Project · System Analyst & Front-End Developer*
 Analyzed complex workflows to eliminate bottlenecks and refined the front-end UI to deliver a seamless, intuitive user experience.
@@ -100,14 +111,6 @@ Developed a real-time inventory and POS system using the **TALL stack** and **Fi
 ### 📊 Automated Excel Data Insertion & Calculation System
 *Personal Project · Full-Stack Developer*
 Developed an automated cross-sheet Excel pipeline using AI-assisted workflows to optimize formulas and eliminate manual data entry.
-
-### 💅 Nails Booking Management System
-*Personal Project · Full-Stack Developer*
-Built a booking system for my girlfriend's small business to manage client appointments and streamline scheduling.
-
-<a href="https://glossxclaw.vercel.app/">
-  <img src="https://img.shields.io/badge/View%20Live%20Site-glossxclaw.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View Live Site">
-</a>
 
 ---
 
