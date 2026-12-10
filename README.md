@@ -93,6 +93,7 @@ Bachelor of Science in Information Systems
 *Personal Project · Full-Stack Developer* <br>
 Built a booking system for my girlfriend's small business to manage client appointments and streamline scheduling.
 <br>
+<br>
 <a href="https://glossxclaw.vercel.app/">
   <img src="https://img.shields.io/badge/View%20Live%20Site-glossxclaw.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View Live Site">
 </a>
