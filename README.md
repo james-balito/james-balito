@@ -25,7 +25,6 @@
 - 🌱 Learning more about full-stack architecture and system analysis
 - 🤖 Using AI-assisted and agentic coding tools (DeepSeek, Claude, Gemini) for debugging, refactoring, and documentation
 - 🟢 **Actively looking for a job** — open to full-stack, front-end, or AI-assisted development roles
-- 🚀 **Portfolio** — [Explore My Portfolio](https://jamesbalito.vercel.app/)
 - 📍 Based in Western Visayas, Philippines
 - 📫 Reach me at **Jamesbalito@gmail.com**
 
