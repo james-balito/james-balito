@@ -4,6 +4,9 @@
   <a href="mailto:Jamesbalito@gmail.com">
     <img src="https://img.shields.io/badge/Open%20to%20Work-🟢%20Actively%20Looking-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="Open to Work">
   </a>
+  <a href="https://jamesbalito.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-jamesbalito.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+  </a>
 </p>
 
 <p align="center">
@@ -17,12 +20,12 @@
 
 ## 🧑‍💻 About Me
 
-**Full-Stack Web Developer** and **Bachelor of Science in Information Systems** graduate with practical experience building dynamic web applications using **Laravel**, **React.js**, **Filament**, and **Typescript** — accelerated by AI-assisted and agentic coding tools. I combine strong system analysis skills with a passion for building seamless, high-performance user interfaces and robust automated data systems.
+**Full-Stack Web Developer** and **Bachelor of Science in Information Systems** graduate with practical experience building dynamic web applications using **Laravel**, **React.js**, **Filament**, and **TypeScript** — accelerated by AI-assisted and agentic coding tools. I combine strong system analysis skills with a passion for building seamless, high-performance user interfaces and robust automated data systems.
 
 - 🌱 Learning more about full-stack architecture and system analysis
 - 🤖 Using AI-assisted and agentic coding tools (DeepSeek, Claude, Gemini) for debugging, refactoring, and documentation
 - 🟢 **Actively looking for a job** — open to full-stack, front-end, or AI-assisted development roles
-- 🚀 **Portfolio** — [Explore My Porfolio](https://jamesbalito.vercel.app/)
+- 🚀 **Portfolio** — [Explore My Portfolio](https://jamesbalito.vercel.app/)
 - 📍 Based in Western Visayas, Philippines
 - 📫 Reach me at **Jamesbalito@gmail.com**
 
@@ -89,30 +92,41 @@ Bachelor of Science in Information Systems
 
 ## 🚀 Projects
 
-### 💅 Nails Booking Management System
-*Personal Project · Full-Stack Developer* <br>
-Built a booking system for my girlfriend's small business to manage client appointments and streamline scheduling.
+### 🏆 Web-Based Veterinary Appointments & Pet Product Shopping System
+*Capstone Project & Published Research · System Analyst & Front-End Developer* <br>
+Analyzed complex workflows to eliminate bottlenecks and refined the front-end UI to deliver a seamless, intuitive user experience. This project was peer-reviewed and published in the **IJCSMC Journal** (April 2026).
 <br>
+<a href="https://www.researchgate.net/publication/405284341_WEB-ACCESS_VETERINARY_APPOINTMENTS_AND_PET_PRODUCT_SHOPPING_WITH_ONLINE_PAYMENT_SERVICES">
+  <img src="https://img.shields.io/badge/Read%20Publication-IJCSMC-2EA043?style=for-the-badge&logo=researchgate&logoColor=white" alt="View Publication">
+</a>
+
+### 🌐 Personal Portfolio Website
+*Personal Project · Full-Stack Developer* <br>
+Designed and developed a modern, responsive portfolio website to showcase my projects, technical skills, and professional experience. Built with a focus on clean UI/UX, smooth animations, and performance optimization.
+<br>
+<a href="https://jamesbalito.vercel.app/">
+  <img src="https://img.shields.io/badge/View%20Live%20Site-jamesbalito.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View Live Site">
+</a>
+
+### 💅 Nails Studio Booking Management System
+*Personal Business Project · Full-Stack Developer* <br>
+Built a custom, full-stack booking system designed specifically for a small nail business to manage real-time appointments, client profiles, and streamline scheduling operations.
 <br>
 <a href="https://glossxclaw.vercel.app/">
   <img src="https://img.shields.io/badge/View%20Live%20Site-glossxclaw.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View Live Site">
 </a>
 
-### 🐾 Payroll with Attendance Import Management System
-*Intern Project · Front-End Developer* <br>
-Built core front-end payroll modules using the **RILT Stack**, optimizing state management to ensure accurate, real-time data rendering.
-
-### 🐾 Web-Based Veterinary Appointments & Pet Product Shopping System
-*Capstone Project · System Analyst & Front-End Developer* <br>
-Analyzed complex workflows to eliminate bottlenecks and refined the front-end UI to deliver a seamless, intuitive user experience.
+### 📊 Payroll with Attendance Import Management System
+*Professional Experience Project · Front-End Developer* <br>
+Developed enterprise-grade payroll modules for **Warlen Industrial Sales Corporation** using the **RILT Stack**. Optimized state management and built custom print features for employee receipts and high-level summary payroll reports.
 
 ### 📦 Hardware Inventory & Point of Sales System
 *Personal Project · Full-Stack Developer* <br>
 Developed a real-time inventory and POS system using the **TALL stack** and **Filament**, featuring automated stock updates, advanced search filtering, and live sales reporting.
 
-### 📊 Automated Excel Data Insertion & Calculation System
+### ⚙️ Automated Excel Data Insertion & Calculation System
 *Personal Project · Full-Stack Developer* <br>
-Developed an automated cross-sheet Excel pipeline using AI-assisted workflows to optimize formulas and eliminate manual data entry.
+Developed an automated cross-sheet Excel pipeline using AI-assisted workflows to optimize complex formulas and eliminate manual data entry bottlenecks.
 
 ---
 
