@@ -30,6 +30,15 @@
 
 ---
 
+## 💼 Experience
+
+**Front-End Developer Intern** — *Warlen Industrial Sales Corporation, Bacolod City* · **Feb 2026 – May 2026**
+
+- Built core front-end payroll modules using the **RILT Stack**, optimizing state management to ensure accurate, real-time data rendering.
+- Collaborated with backend developers and designers to align UI components with business logic and database requirements.
+
+---
+
 ## 🎓 Education
 
 **Colegio de Sta. Ana de Victorias** — *2022 – 2026*
@@ -84,14 +93,6 @@ Bachelor of Science in Information Systems
 > **Deployment & Workflow:** Vercel, Railway, Laragon, and GitHub Actions.
 > **AI-assisted development:** Using DeepSeek, Claude, and Gemini as agentic coding assistants for debugging, refactoring, and documentation.
 
----
-
-## 💼 Experience
-
-**Front-End Developer Intern** — *Warlen Industrial Sales Corporation, Bacolod City* · **Feb 2026 – May 2026**
-
-- Built core front-end payroll modules using the **RILT Stack**, optimizing state management to ensure accurate, real-time data rendering.
-- Collaborated with backend developers and designers to align UI components with business logic and database requirements.
 
 ---
 
