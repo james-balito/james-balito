@@ -30,6 +30,44 @@
 
 ---
 
+# 🚀 Projects
+
+### 🏆 Web-Based Veterinary Appointments & Pet Product Shopping System
+*Capstone Project & Published Research · System Analyst & Front-End Developer* <br>
+Analyzed complex workflows to eliminate bottlenecks and refined the front-end UI to deliver a seamless, intuitive user experience. This project was peer-reviewed and published in the **IJCSMC Journal** (April 2026).
+<br>
+<a href="https://www.researchgate.net/publication/405284341_WEB-ACCESS_VETERINARY_APPOINTMENTS_AND_PET_PRODUCT_SHOPPING_WITH_ONLINE_PAYMENT_SERVICES">
+  <img src="https://img.shields.io/badge/Read%20Publication-IJCSMC-2EA043?style=for-the-badge&logo=researchgate&logoColor=white" alt="View Publication">
+</a>
+
+### 🌐 Personal Portfolio Website
+*Personal Project · Full-Stack Developer* <br>
+**Stack:** React · TypeScript · Tailwind CSS · Vercel <br>
+Designed and developed a modern, responsive portfolio website to showcase my projects, technical skills, and professional experience. Built with a focus on clean UI/UX, smooth animations, and performance optimization.
+<br>
+<a href="https://jamesbalito.vercel.app/">
+  <img src="https://img.shields.io/badge/View%20Live%20Site-jamesbalito.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View Live Site">
+</a>
+
+### 💅 Nails Studio Booking Management System
+*Personal Business Project · Full-Stack Developer*
+ <br>
+**Stack:** React · TypeScript · Vite · Tailwind CSS · Vercel <br>
+Built a custom, full-stack booking system designed specifically for a small nail business to manage real-time appointments, client profiles, and streamline scheduling operations.
+<br>
+<a href="https://glossxclaw.vercel.app/">
+  <img src="https://img.shields.io/badge/View%20Live%20Site-glossxclaw.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View Live Site">
+</a>
+
+### 📊 Payroll with Attendance Import Management System
+*Professional Experience Project · Front-End Developer* <br>
+**Stack:** Laravel · React · InertiaJS · Tailwind CSS <br>
+Contributed as front-end developer to build enterprise-grade payroll modules for **Warlen Industrial Sales Corporation** using the **RILT Stack**. Optimized state management and built custom print features for employee receipts and high-level summary payroll reports.
+
+### 📦 Hardware Inventory & Point of Sales System
+*Personal Project · Full-Stack Developer* <br>
+**Stack:** Laravel · React · InertiaJS · Tailwind CSS · MySQL <br>
+Developed a real-time inventory and POS system using the **RILT stack**, featuring automated stock updates, advanced search filtering, and live sales reporting.
 ## 💼 Experience
 
 **Front-End Developer Intern** — *Warlen Industrial Sales Corporation, Bacolod City* · **Feb 2026 – May 2026**
@@ -92,48 +130,6 @@ Bachelor of Science in Information Systems
 > > **Also familiar with:** Java, C++, and Bootstrap from academic coursework.
 > **Deployment & Workflow:** Vercel, Railway, Laragon, and GitHub Actions.
 > **AI-assisted development:** Using DeepSeek, Claude, and Gemini as agentic coding assistants for debugging, refactoring, and documentation.
-
-
----
-
-## 🚀 Projects
-
-### 🏆 Web-Based Veterinary Appointments & Pet Product Shopping System
-*Capstone Project & Published Research · System Analyst & Front-End Developer* <br>
-Analyzed complex workflows to eliminate bottlenecks and refined the front-end UI to deliver a seamless, intuitive user experience. This project was peer-reviewed and published in the **IJCSMC Journal** (April 2026).
-<br>
-<a href="https://www.researchgate.net/publication/405284341_WEB-ACCESS_VETERINARY_APPOINTMENTS_AND_PET_PRODUCT_SHOPPING_WITH_ONLINE_PAYMENT_SERVICES">
-  <img src="https://img.shields.io/badge/Read%20Publication-IJCSMC-2EA043?style=for-the-badge&logo=researchgate&logoColor=white" alt="View Publication">
-</a>
-
-### 🌐 Personal Portfolio Website
-*Personal Project · Full-Stack Developer* <br>
-**Stack:** React · TypeScript · Tailwind CSS · Vercel <br>
-Designed and developed a modern, responsive portfolio website to showcase my projects, technical skills, and professional experience. Built with a focus on clean UI/UX, smooth animations, and performance optimization.
-<br>
-<a href="https://jamesbalito.vercel.app/">
-  <img src="https://img.shields.io/badge/View%20Live%20Site-jamesbalito.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View Live Site">
-</a>
-
-### 💅 Nails Studio Booking Management System
-*Personal Business Project · Full-Stack Developer*
- <br>
-**Stack:** React · TypeScript · Vite · Tailwind CSS · Vercel <br>
-Built a custom, full-stack booking system designed specifically for a small nail business to manage real-time appointments, client profiles, and streamline scheduling operations.
-<br>
-<a href="https://glossxclaw.vercel.app/">
-  <img src="https://img.shields.io/badge/View%20Live%20Site-glossxclaw.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View Live Site">
-</a>
-
-### 📊 Payroll with Attendance Import Management System
-*Professional Experience Project · Front-End Developer* <br>
-**Stack:** Laravel · React with InertaJS · Tailwind CSS <br>
-Contributed as front-end developer to build enterprise-grade payroll modules for **Warlen Industrial Sales Corporation** using the **RILT Stack**. Optimized state management and built custom print features for employee receipts and high-level summary payroll reports.
-
-### 📦 Hardware Inventory & Point of Sales System
-*Personal Project · Full-Stack Developer* <br>
-**Stack:** Laravel · ReactJs · InertiaJS · Tailwind CSS · MySQL <br>
-Developed a real-time inventory and POS system using the **RILT stack**, featuring automated stock updates, advanced search filtering, and live sales reporting.
 
 ---
 
