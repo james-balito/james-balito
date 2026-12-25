@@ -81,6 +81,7 @@ Bachelor of Science in Information Systems
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 > > **Also familiar with:** Java, C++, and Bootstrap from academic coursework.
+> **Deployment & Workflow:** Vercel, Railway, Laragon, and GitHub Actions.
 > **AI-assisted development:** Using DeepSeek, Claude, and Gemini as agentic coding assistants for debugging, refactoring, and documentation.
 
 ---
