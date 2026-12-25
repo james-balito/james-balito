@@ -107,6 +107,7 @@ Analyzed complex workflows to eliminate bottlenecks and refined the front-end UI
 
 ### 🌐 Personal Portfolio Website
 *Personal Project · Full-Stack Developer* <br>
+**Stack:** React · TypeScript · Tailwind CSS · Vercel <br>
 Designed and developed a modern, responsive portfolio website to showcase my projects, technical skills, and professional experience. Built with a focus on clean UI/UX, smooth animations, and performance optimization.
 <br>
 <a href="https://jamesbalito.vercel.app/">
