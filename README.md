@@ -126,11 +126,13 @@ Built a custom, full-stack booking system designed specifically for a small nail
 
 ### 📊 Payroll with Attendance Import Management System
 *Professional Experience Project · Front-End Developer* <br>
+**Stack:** Laravel · React with InertaJS · Tailwind CSS <br>
 Contributed as front-end developer to build enterprise-grade payroll modules for **Warlen Industrial Sales Corporation** using the **RILT Stack**. Optimized state management and built custom print features for employee receipts and high-level summary payroll reports.
 
 ### 📦 Hardware Inventory & Point of Sales System
 *Personal Project · Full-Stack Developer* <br>
-Developed a real-time inventory and POS system using the **TALL stack** and **Filament**, featuring automated stock updates, advanced search filtering, and live sales reporting.
+**Stack:** Laravel · ReactJs · InertiaJS · Tailwind CSS · MySQL <br>
+Developed a real-time inventory and POS system using the **RILT stack**, featuring automated stock updates, advanced search filtering, and live sales reporting.
 
 ---
 
