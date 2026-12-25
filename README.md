@@ -114,7 +114,9 @@ Designed and developed a modern, responsive portfolio website to showcase my pro
 </a>
 
 ### 💅 Nails Studio Booking Management System
-*Personal Business Project · Full-Stack Developer* <br>
+*Personal Business Project · Full-Stack Developer*
+ <br>
+**Stack:** React · TypeScript · Vite · Tailwind CSS · Vercel <br>
 Built a custom, full-stack booking system designed specifically for a small nail business to manage real-time appointments, client profiles, and streamline scheduling operations.
 <br>
 <a href="https://glossxclaw.vercel.app/">
