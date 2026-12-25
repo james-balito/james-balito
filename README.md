@@ -80,7 +80,7 @@ Bachelor of Science in Information Systems
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
-> **Also familiar with:** Java, C++, and Bootstrap from academic coursework.
+> > **Also familiar with:** Java, C++, and Bootstrap from academic coursework.
 > **AI-assisted development:** Using DeepSeek, Claude, and Gemini as agentic coding assistants for debugging, refactoring, and documentation.
 
 ---
