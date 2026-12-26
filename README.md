@@ -145,7 +145,7 @@ Bachelor of Science in Information Systems
 - 📄 **Certificate of Publication** — Peer-reviewed research paper, *"Web-Access Veterinary Appointments and Pet Product Shopping with Online Payment Services"* in the **IJCSMC Journal** *(April 2026)*
 - 🚀 **DICT Seminar**: Startup Awareness, Cybersecurity, Web3 & Blockchain *(Sept 2025)*
 - 📋 **Project Management**: Building Success, One at a Time *(Dec 2024)*
-- 🤖 **AI in Education**: Enhancing Student Success *(Dec 2024)*
+- 🤖 **AI in Education**: Enhancing Student Success *(Deca 2024)*
 - 🎬 **Victorias In Motion** *(Oct 2024)*
 - 💬 **Let's CHAT to Navigate the Future with Success** *(Dec 2023)*
 
@@ -153,5 +153,4 @@ Bachelor of Science in Information Systems
 
 <p align="center">
   <i>Thanks for stopping by — feel free to reach out! 🚀</i>
-  <a href="#hi-there-im-james-o-balito-">⬆ Back to top</a>
 </p>
