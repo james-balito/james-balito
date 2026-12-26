@@ -1,4 +1,7 @@
 <h1 align="center">Hi there, I'm James O. Balito 👋</h1>
+<p align="center">
+  <b>Full-Stack Web Developer · BS Information Systems Graduate · Western Visayas, PH</b>
+</p>
 
 <p align="center">
   <a href="mailto:Jamesbalito@gmail.com">
