@@ -37,6 +37,7 @@
 
 ### 🏆 Web-Based Veterinary Appointments & Pet Product Shopping System
 *Capstone Project & Published Research · System Analyst & Front-End Developer* <br>
+**Role Focus:** System Analysis · Front-End Development <br>
 Analyzed complex workflows to eliminate bottlenecks and refined the front-end UI to deliver a seamless, intuitive user experience. This project was peer-reviewed and published in the **IJCSMC Journal** (April 2026).
 <br>
 <a href="https://www.researchgate.net/publication/405284341_WEB-ACCESS_VETERINARY_APPOINTMENTS_AND_PET_PRODUCT_SHOPPING_WITH_ONLINE_PAYMENT_SERVICES">
