@@ -153,4 +153,5 @@ Bachelor of Science in Information Systems
 
 <p align="center">
   <i>Thanks for stopping by — feel free to reach out! 🚀</i>
+  <a href="#hi-there-im-james-o-balito-">⬆ Back to top</a>
 </p>
