@@ -29,6 +29,7 @@
 - 🤖 Using AI-assisted and agentic coding tools (DeepSeek, Claude, Gemini) for debugging, refactoring, and documentation
 - 💼 Open to **remote, hybrid, or on-site** opportunities (full-time or freelance)
 - 📍 Based in Western Visayas, Philippines
+- 🗣️ Languages: English · Tagalog · Hiligaynon
 - 📫 Reach me at **Jamesbalito@gmail.com**
 
 ---
