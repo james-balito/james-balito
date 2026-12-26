@@ -70,7 +70,7 @@ Contributed as front-end developer to build enterprise-grade payroll modules for
 
 ### 📦 Hardware Inventory & Point of Sales System
 *Personal Project · Full-Stack Developer* <br>
-**Stack:** Laravel · React · InertiaJS · Tailwind CSS · MySQL <br>
+**Stack:** Laravel · React.js · Inertia.js · Tailwind CSS · MySQL <br>
 Developed a real-time inventory and POS system using the **RILT stack**, featuring automated stock updates, advanced search filtering, and live sales reporting.
 ## 💼 Experience
 
